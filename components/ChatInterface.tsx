@@ -155,7 +155,7 @@ const ChatInterface: React.FC<ChatInterfaceProps> = ({ initialMessage, onReset }
   };
 
   return (
-    <div className="flex flex-col h-full w-full relative">
+    <div className="flex flex-col h-[100dvh] w-full relative">
       
       {/* Header */}
       <header className="absolute top-0 left-0 right-0 z-50 px-6 py-4 flex justify-between items-center bg-gradient-to-b from-black/80 to-transparent backdrop-blur-[2px]">
