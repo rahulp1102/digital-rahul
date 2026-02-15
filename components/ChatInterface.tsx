@@ -188,7 +188,7 @@ const ChatInterface: React.FC<ChatInterfaceProps> = ({ initialMessage, onReset }
       </header>
 
       {/* Chat Area */}
-      <div className="flex-1 overflow-y-auto scroll-smooth no-scrollbar">
+      <div className="flex-1 overflow-y-auto scroll-smooth no-scrollbar pb-32">
         <div className="max-w-3xl mx-auto pt-24 pb-48 px-4 flex flex-col gap-8">
           {messages.map((msg) => (
             <MessageBubble key={msg.id} message={msg} />
@@ -205,7 +205,7 @@ const ChatInterface: React.FC<ChatInterfaceProps> = ({ initialMessage, onReset }
       </div>
 
       {/* Input Dock */}
-      <div className="absolute bottom-0 left-0 right-0 z-40 bg-gradient-to-t from-[#050505] via-[#050505]/95 to-transparent pt-12 pb-8 px-4">
+      <div className="fixed bottom-0 left-0 right-0 z-40 bg-gradient-to-t from-[#050505] via-[#050505]/95 to-transparent pt-12 pb-8 px-4">
         <div className="max-w-3xl mx-auto relative">
           <div className="relative flex items-end gap-2 bg-[#141414]/80 backdrop-blur-xl border border-white/10 rounded-[26px] p-2 pr-3 shadow-2xl ring-1 ring-white/5 focus-within:ring-white/10 focus-within:border-white/20 transition-all duration-300">
             <textarea
