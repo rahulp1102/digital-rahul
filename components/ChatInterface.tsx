@@ -155,10 +155,10 @@ const ChatInterface: React.FC<ChatInterfaceProps> = ({ initialMessage, onReset }
   };
 
   return (
-    <div className="flex flex-col h-[100dvh] w-full relative">
+    <div className="flex flex-col min-h-screen w-full relative bg-[#050505]">
       
       {/* Header */}
-      <header className="absolute top-0 left-0 right-0 z-50 px-6 py-4 flex justify-between items-center bg-gradient-to-b from-black/80 to-transparent backdrop-blur-[2px]">
+      <header className="sticky top-0 left-0 right-0 z-50 px-6 py-4 flex justify-between items-center bg-gradient-to-b from-black/80 to-transparent backdrop-blur-[2px]">
         <div className="flex items-center gap-3 cursor-pointer group" onClick={onReset}>
           <div className="relative">
             <img 
@@ -188,8 +188,8 @@ const ChatInterface: React.FC<ChatInterfaceProps> = ({ initialMessage, onReset }
       </header>
 
       {/* Chat Area */}
-      <div className="flex-1 overflow-y-auto scroll-smooth no-scrollbar pb-32">
-        <div className="max-w-3xl mx-auto pt-24 pb-48 px-4 flex flex-col gap-8">
+      <div className="flex-1 overflow-y-auto scroll-smooth no-scrollbar pt-20 pb-40">
+          <div className="max-w-3xl mx-auto px-4 flex flex-col gap-8">
           {messages.map((msg) => (
             <MessageBubble key={msg.id} message={msg} />
           ))}
