@@ -14,7 +14,7 @@ const LandingView: React.FC<LandingViewProps> = ({ onStart }) => {
   ];
 
   return (
-    <div className="h-full w-full flex flex-col items-center justify-center p-6 text-center max-w-5xl mx-auto relative perspective-1000">
+    <div className="min-h-[100dvh] w-full flex flex-col items-center justify-start pt-16 pb-32 px-6 text-center max-w-5xl mx-auto relative perspective-1000 overflow-y-auto">
       
       {/* Hero Section */}
       <div className="flex flex-col items-center mb-16 relative z-10">
